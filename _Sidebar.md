@@ -1,3 +1,3 @@
 # Wiki
-[Home}(https://github.com/ishovkun/wings/wiki)
+* [Home](https://github.com/ishovkun/wings/wiki)
 # Documentation
