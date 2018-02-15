@@ -1,6 +1,6 @@
 # Wiki
 * [Home](https://github.com/ishovkun/wings/wiki)
-# Documentation
+# Equations
 * Blackoil
 * Elasticity
 * IMPES
