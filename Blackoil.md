@@ -1,78 +1,32 @@
 # Wings Multiphase
 Github markdown currently doesn't support math rendering, so this page is useless.
-
 Water Equation
-$$$
-\frac{\phi}{B_w} \frac{\partial S_w}{\partial t} +
-\frac{S_w}{B_w^0} \left(\frac{1}{N} + \phi^0 C_w  \right) \frac{\partial p}{\partial t} +
-\frac{S_w \alpha}{B_w^0} \frac{\partial \varepsilon_v}{\partial t} 
-=
--\nabla \cdot \left[ \frac{k k_w}{B_w \mu_w} \left( \nabla p_w - \rho_w \bold{g}  \right)  \right]
-$$$
-Oil Equation
-$$$
-\frac{\phi}{B_o} \frac{\partial S_w}{\partial t} +
-\frac{S_w}{B_o^0} \left(\frac{1}{N} + \phi^0 C_o  \right) \frac{\partial p}{\partial t} +
-\frac{S_o \alpha}{B_o^0} \frac{\partial \varepsilon_v}{\partial t} 
-=
--\nabla \cdot \left[ \frac{k k_o}{B_o \mu_o} \left( \nabla p_o - \rho_o \bold{g}  \right)  \right]
-$$$
-Gas equation
-$$$
-\begin{aligned}
-\phi \left( \frac{1}{B_g} \frac{\partial S_g}{\partial t} +
-\frac{R_{go}^o}{B_o} \frac{\partial S_o}{\partial t} +
-\frac{R_{gw}^w}{B_g} \frac{\partial S_g}{\partial t}
-\right)
-+ \left[
-\left( 
-\frac{S_g}{B_g} +
-\frac{S_o R_{go}^o}{B_o} +
-\frac{S_w R_{gw}^w}{B_g}
-\right) \frac{1}{N}
-+
-\phi \left(
-S_g c_g + S_o R_{go}^o c_o + 
-S_w R_{gw}^w c_w + 
-\frac{S_o}{B_o} R_{go}^{o '} + 
-\frac{S_w}{B_w} R_{gw}^{w '}
-\right)
-\right] \frac{\partial p}{\partial t} 
-+  \\
-\left( \frac{c_g}{B_g} + \frac{S_o R_{go}^o}{B_o} + \frac{S_w R_{gw}^w}{B_w}  \right) \alpha \frac{\partial \varepsilon_v}{\partial t} 
-=
--\nabla \cdot \left[
-\frac{k k_g}{B_g \mu_g} \left( \nabla p_g - \rho_g \bold{g}  \right)  +
-R_{go}^o \frac{k k_o}{B_o \mu_o} \left( \nabla p_o - \rho_o \bold{g}  \right)  +
-R_{gw}^w \frac{k k_w}{B_w \mu_w} \left( \nabla p_w - \rho_w \bold{g}  \right)
-\right]
-\end{aligned}
-$$$
+![equation](http://latex.codecogs.com/gif.latex?%5Cfrac%7B%5Cphi%7D%7BB_w%7D%20%5Cfrac%7B%5Cpartial%20S_w%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BS_w%7D%7BB_w%5E0%7D%20%5Cleft%28%5Cfrac%7B1%7D%7BN%7D%20&plus;%20%5Cphi%5E0%20C_w%20%5Cright%29%20%5Cfrac%7B%5Cpartial%20p%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BS_w%20%5Calpha%7D%7BB_w%5E0%7D%20%5Cfrac%7B%5Cpartial%20%5Cvarepsilon_v%7D%7B%5Cpartial%20t%7D%20%3D%20-%5Cnabla%20%5Ccdot%20%5Cleft%5B%20%5Cfrac%7Bk%20k_w%7D%7BB_w%20%5Cmu_w%7D%20%5Cleft%28%20%5Cnabla%20p_w%20-%20%5Crho_w%20%5Cbold%7Bg%7D%20%5Cright%29%20%5Cright%5D)
 
-Multiply Each equation by cell volume and apply notation.
+Oil Equation
+
+![equation](http://latex.codecogs.com/gif.latex?%5Cfrac%7B%5Cphi%7D%7BB_o%7D%20%5Cfrac%7B%5Cpartial%20S_w%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BS_w%7D%7BB_o%5E0%7D%20%5Cleft%28%5Cfrac%7B1%7D%7BN%7D%20&plus;%20%5Cphi%5E0%20C_o%20%5Cright%29%20%5Cfrac%7B%5Cpartial%20p%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BS_o%20%5Calpha%7D%7BB_o%5E0%7D%20%5Cfrac%7B%5Cpartial%20%5Cvarepsilon_v%7D%7B%5Cpartial%20t%7D%20%3D%20-%5Cnabla%20%5Ccdot%20%5Cleft%5B%20%5Cfrac%7Bk%20k_o%7D%7BB_o%20%5Cmu_o%7D%20%5Cleft%28%20%5Cnabla%20p_o%20-%20%5Crho_o%20%5Cbold%7Bg%7D%20%5Cright%29%20%5Cright%5D)
+
+Gas equation
+
+![equation](http://latex.codecogs.com/gif.latex?%5Cbegin%7Baligned%7D%20%5Cphi%20%5Cleft%28%20%5Cfrac%7B1%7D%7BB_g%7D%20%5Cfrac%7B%5Cpartial%20S_g%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BR_%7Bgo%7D%5Eo%7D%7BB_o%7D%20%5Cfrac%7B%5Cpartial%20S_o%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BR_%7Bgw%7D%5Ew%7D%7BB_g%7D%20%5Cfrac%7B%5Cpartial%20S_g%7D%7B%5Cpartial%20t%7D%20%5Cright%29%20&plus;%20%5Cleft%5B%20%5Cleft%28%20%5Cfrac%7BS_g%7D%7BB_g%7D%20&plus;%20%5Cfrac%7BS_o%20R_%7Bgo%7D%5Eo%7D%7BB_o%7D%20&plus;%20%5Cfrac%7BS_w%20R_%7Bgw%7D%5Ew%7D%7BB_g%7D%20%5Cright%29%20%5Cfrac%7B1%7D%7BN%7D%20&plus;%20%5Cphi%20%5Cleft%28%20S_g%20c_g%20&plus;%20S_o%20R_%7Bgo%7D%5Eo%20c_o%20&plus;%20S_w%20R_%7Bgw%7D%5Ew%20c_w%20&plus;%20%5Cfrac%7BS_o%7D%7BB_o%7D%20R_%7Bgo%7D%5E%7Bo%20%27%7D%20&plus;%20%5Cfrac%7BS_w%7D%7BB_w%7D%20R_%7Bgw%7D%5E%7Bw%20%27%7D%20%5Cright%29%20%5Cright%5D%20%5Cfrac%7B%5Cpartial%20p%7D%7B%5Cpartial%20t%7D%20&plus;%20%5C%5C%20%5Cleft%28%20%5Cfrac%7Bc_g%7D%7BB_g%7D%20&plus;%20%5Cfrac%7BS_o%20R_%7Bgo%7D%5Eo%7D%7BB_o%7D%20&plus;%20%5Cfrac%7BS_w%20R_%7Bgw%7D%5Ew%7D%7BB_w%7D%20%5Cright%29%20%5Calpha%20%5Cfrac%7B%5Cpartial%20%5Cvarepsilon_v%7D%7B%5Cpartial%20t%7D%20%3D%20-%5Cnabla%20%5Ccdot%20%5Cleft%5B%20%5Cfrac%7Bk%20k_g%7D%7BB_g%20%5Cmu_g%7D%20%5Cleft%28%20%5Cnabla%20p_g%20-%20%5Crho_g%20%5Cbold%7Bg%7D%20%5Cright%29%20&plus;%20R_%7Bgo%7D%5Eo%20%5Cfrac%7Bk%20k_o%7D%7BB_o%20%5Cmu_o%7D%20%5Cleft%28%20%5Cnabla%20p_o%20-%20%5Crho_o%20%5Cbold%7Bg%7D%20%5Cright%29%20&plus;%20R_%7Bgw%7D%5Ew%20%5Cfrac%7Bk%20k_w%7D%7BB_w%20%5Cmu_w%7D%20%5Cleft%28%20%5Cnabla%20p_w%20-%20%5Crho_w%20%5Cbold%7Bg%7D%20%5Cright%29%20%5Cright%5D%20%5Cend%7Baligned%7D)
+
+## Short notation
 Water:
-$$$
-C_{1w} \frac{\partial S_w}{\partial t} +  C_{1p} \frac{\partial p}{\partial t} + 
-C_{1\epsilon} \frac{\partial \varepsilon_V}{\partial t} = \sum_f T_w^f \Delta p_f - \sum_f G_w^f + Q_w
-$$$
+
+![equation](http://latex.codecogs.com/gif.latex?C_%7B1w%7D%20%5Cfrac%7B%5Cpartial%20S_w%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B1p%7D%20%5Cfrac%7B%5Cpartial%20p%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B1%5Cepsilon%7D%20%5Cfrac%7B%5Cpartial%20%5Cvarepsilon_V%7D%7B%5Cpartial%20t%7D%20%3D%20%5Csum_f%20T_w%5Ef%20%5CDelta%20p_f%20-%20%5Csum_f%20G_w%5Ef%20&plus;%20Q_w)
+
 
 Oil:
-$$$
-C_{2o} \frac{\partial S_o}{\partial t} +  C_{2p} \frac{\partial p}{\partial t} + 
-C_{2\epsilon} \frac{\partial \varepsilon_V}{\partial t} = \sum_f T_o^f \Delta p_o^f - \sum_f G_o^f + Q_o
-$$$
+
+![equation](http://latex.codecogs.com/gif.latex?C_%7B2o%7D%20%5Cfrac%7B%5Cpartial%20S_o%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B2p%7D%20%5Cfrac%7B%5Cpartial%20p%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B2%5Cepsilon%7D%20%5Cfrac%7B%5Cpartial%20%5Cvarepsilon_V%7D%7B%5Cpartial%20t%7D%20%3D%20%5Csum_f%20T_o%5Ef%20%5CDelta%20p_o%5Ef%20-%20%5Csum_f%20G_o%5Ef%20&plus;%20Q_o)
+
 
 Gas:
-$$$
-C_{3g} \frac{\partial S_g}{\partial t} + C_{3o} \frac{\partial S_o}{\partial t} + C_{3w} \frac{\partial S_w}{\partial t} +
-C_{3p} \frac{\partial p}{\partial t} +  C_{3\epsilon} \frac{\partial \varepsilon_V}{\partial t} =
-\sum_f \left( 
-T_g^f \Delta p_g^f +  R_{go}^{o f} T_o^f \Delta p_o^f  + R_{gw}^{w f} T_w^f \Delta p_w^f 
-- G_g^f - R_{go}^{o f} G_o^f - R_{gw}^{w f} G_w^f
-\right)
- + Q_g
-$$$
-Coefficients:
+
+![equation](http://latex.codecogs.com/gif.latex?C_%7B3g%7D%20%5Cfrac%7B%5Cpartial%20S_g%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B3o%7D%20%5Cfrac%7B%5Cpartial%20S_o%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B3w%7D%20%5Cfrac%7B%5Cpartial%20S_w%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B3p%7D%20%5Cfrac%7B%5Cpartial%20p%7D%7B%5Cpartial%20t%7D%20&plus;%20C_%7B3%5Cepsilon%7D%20%5Cfrac%7B%5Cpartial%20%5Cvarepsilon_V%7D%7B%5Cpartial%20t%7D%20%3D%20%5Csum_f%20%5Cleft%28%20T_g%5Ef%20%5CDelta%20p_g%5Ef%20&plus;%20R_%7Bgo%7D%5E%7Bo%20f%7D%20T_o%5Ef%20%5CDelta%20p_o%5Ef%20&plus;%20R_%7Bgw%7D%5E%7Bw%20f%7D%20T_w%5Ef%20%5CDelta%20p_w%5Ef%20-%20G_g%5Ef%20-%20R_%7Bgo%7D%5E%7Bo%20f%7D%20G_o%5Ef%20-%20R_%7Bgw%7D%5E%7Bw%20f%7D%20G_w%5Ef%20%5Cright%29%20&plus;%20Q_g)
+
+## Coefficients:
 $$$
 \begin{aligned}
 & C_{1w} = \frac{\phi}{B_w} \Delta V \quad &C_{1p} &= \frac{S_w}{B_w} \left( \frac{1}{N} + \phi^0 c_w \right) \Delta V 
