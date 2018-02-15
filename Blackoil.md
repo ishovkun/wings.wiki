@@ -1,5 +1,7 @@
 # Wings Multiphase
-$$ e=mc^2 $$
+![f1]
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 Water Equation
 $$$
 \frac{\phi}{B_w} \frac{\partial S_w}{\partial t} +
