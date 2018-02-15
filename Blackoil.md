@@ -1,7 +1,6 @@
 # Wings Multiphase
-![f1]
+Github markdown currently doesn't support math rendering, so this page is useless.
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 Water Equation
 $$$
 \frac{\phi}{B_w} \frac{\partial S_w}{\partial t} +
