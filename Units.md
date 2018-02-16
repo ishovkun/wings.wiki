@@ -4,6 +4,9 @@
 This unit system is almost equivalent to the standard SI system with the exception of permeability, which is measured in milidarcies. (1 md = 9.869233e-16 m<sup>2</sup>).
 
 Affected keywords:
+### Mesh section
+* Mesh file: coordinates in m
+* Make mesh: coordinates in m
 ### Well data section
 * Wells (radius entry): radius in m<sup>2</sup>
 * Wells (points entry): points in m
@@ -25,6 +28,6 @@ Affected keywords:
     * PVT water
     * PVT oil
     * PVT gas
-### Solver section
-    * Minimum time step: s
-    * T max: s
+### Solver 
+* Minimum time step: s
+* T max: s
