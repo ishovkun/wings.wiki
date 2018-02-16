@@ -48,3 +48,9 @@ Gas:
 ![equation](http://latex.codecogs.com/gif.latex?%5Cbegin%7Baligned%7D%20%26%20Q_w%20%3D%20%5Cfrac%7B%5Ctilde%7Bm%7D_w%7D%7B%5Crho_w%5E%7Bsc%7D%7D%20%5Cquad%20%26Q_o%20%3D%20%5Cfrac%7B%5Ctilde%7Bm%7D_o%7D%7B%5Crho_o%5E%7Bsc%7D%7D%20%5Cend%7Baligned%7D)
 
 ![equation](http://latex.codecogs.com/gif.latex?%5Cbegin%7Baligned%7D%20Q_g%20%3D%20%5Cfrac%7B%5Ctilde%7Bm%7D_g%7D%7B%5Crho_g%5E%7Bsc%7D%7D%20&plus;%20%5Cbegin%7Bcases%7D%200%20%26%5Ctext%7Bif%20injector%7D%20%5C%5C%20%5Cfrac%7BR_%7Bgo%7D%5Eo%20%5Ctilde%7Bm%7D_o%20&plus;%20R_%7Bgw%7D%5Ew%20%5Ctilde%7Bm%7D_w%7D%7B%5Crho_g%5E%7Bsc%7D%7D%20%26%5Ctext%7Bif%20producer%7D%20%5Cend%7Bcases%7D%20%5Cend%7Baligned%7D)
+
+## Basic notation
+ϕ is porosity, 
+k is absolute permeability,
+S<sub>w</sub>, S<sub>o</sub>, and S<sub>g</sub> are water, oil, and gas saturations, respectively,
+μ<sub>w</sub>, μ<sub>o</sub>, and μ<sub>g</sub> are water, oil, and gas viscosities, respectively,
