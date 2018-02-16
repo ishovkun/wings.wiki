@@ -39,7 +39,7 @@ B, 0.01,
 4 - phase 3 injector rate control (fixed phase injection rate). Phase 3 is always gas -- not implemented \
 Gas injectors not implemented yet!
 
-## Examples
+**Examples** \
 The following example tells well A to produce with the rate 15 from the beginning of simulation.
 At time 1 well A is inactive. At time 1 well B is in BHP control with pressure = 10. 
 ```
