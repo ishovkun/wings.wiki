@@ -4,8 +4,11 @@
 The diagram above demonstrates the behavior of gas, oil, and water components in in-situ conditions above and below the bubble point as well is on the surface (standard conditions). 
 We assume that above the bubble point gas, oil, and water components are distributed in only liquid (oil and water) phases (left column in the figure). When the reservoir pressure falls below the bubble point, gas may come out of either liquid phase*. 
 Rigorously speaking, during the transition across the bubble point, some amount of the gas component is transferred into the gaseous phase from both water and oleic phases. No transfer from the oleic phase to water phase or vice versa is allowed. 
-Below the bubble point, all three phases are present in the reservoir. At the same time, the constitutes of these phases is not the same under the reservoir and surface conditions. **Wings** Blackoil formulation assumes that upon a transfer to the surface, gas can comes out of all three phases. No other component is released from other phases: water does not come out of the oleic or gaseous phases, oil is not released from water and gas either.
+Below the bubble point, all three phases are present in the reservoir. At the same time, the constitutes of these phases is not the same under the reservoir and surface conditions. **Wings** Blackoil formulation assumes that upon a transfer to the surface, gas can comes out of all three phases. No other component is released from other phases: water does not come out of the oleic or gaseous phases and oil is not released from water and gas either.
 
+The coefficients characterizing the amount of dissolved gas are as follows:
+R<subscript>go</subscript> (aka R<subscript>s</subscript>) is the amount of gas dissolved in the oleic phase in reservoir conditions.
+R<subscript>gw</subscript> is the amount of gas dissolved in the water phase (I guess at some point I will allow this quantity to be non-zero only in the CO2 applications).
 
 *Note that Blackoil models usually consider gas only dissolved in oil. Since Wings also aims model to CO<sub>2</sub> sequestration applications, we allow gas to be dissolved in the water phase as well.  
 
