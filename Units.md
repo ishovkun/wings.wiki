@@ -27,6 +27,8 @@ Affected keywords:
     * Porosity
     * Young's modulus
     * Poisson's ratio
+* Permeability: md
+* Young's modulus (value entry): Pa
 * Density: kg/m<sup>3</sup>
     * Density water
     * Density oil
@@ -53,12 +55,14 @@ This unit system tries to mimic the conventional units used in Petroleum Enginee
 * Wells (points entry): points in ft
 * Schedule (value entry): fluid (water/oil) rate in stb<sup>3</sup>/day, gas rate in ft<sup>3</sup>/day, pressure in Pa
 ### Equation data section
-* All bitmap keywords (coord entry): coordinates in m
+* All bitmap keywords (coord entry): coordinates in ft
     * Permeability
     * Porosity
     * Young's modulus
     * Poisson's ratio
-* Density: kg/m<sup>3</sup>
+* Permeability: md
+* Young's modulus (value entry): psi
+* Density: lb<sub>m</sub>/ft<sup>3</sup>
     * Density water
     * Density oil
     * Density gas
@@ -70,5 +74,5 @@ This unit system tries to mimic the conventional units used in Petroleum Enginee
     * PVT oil
     * PVT gas
 ### Solver 
-* Minimum time step: s
+* Minimum time step: day
 * T max: day
