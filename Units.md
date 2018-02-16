@@ -5,8 +5,8 @@
 **Wings** uses exactly the following conversion unit constants: \
 1 Da (aka [darcy](https://en.wikipedia.org/wiki/Darcy_(unit))) = 9.869233<sup>-13</sup> m<sup>2</sup> (1 md = 10<sup>-3</sup> Da), \
 1 ft (aka [foot](https://en.wikipedia.org/wiki/Foot_(unit))) = 0.3048 m, \
-1 day (you know, the period of the Earth turnaround) = 86400 s, \
-1 bl (aka stb = stock tank barrel/us oil barrel) = 0.158987294928 m<sup>3</sup>, \
+1 [day](https://en.wikipedia.org/wiki/Day) (you know, the period of the Earth turnaround) = 86400 s, \
+1 [bl](https://en.wikipedia.org/wiki/Barrel_(unit)#Oil_barrel) (aka stb = stock tank barrel/us oil barrel) = 0.158987294928 m<sup>3</sup>, \
 1 cP (aka centipoise) = 10<sup>-3</sup>, \
 **Gravity constant** = 9.80665 m/s<sup>2</sup>.
 
