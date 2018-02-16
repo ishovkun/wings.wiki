@@ -1,7 +1,7 @@
-* Mesh
-    * [Global refinement steps](https://github.com/ishovkun/wings/wiki/Global-refinement-steps)
-    * [Adaptive refinement steps](https://github.com/ishovkun/wings/wiki/Adaptive-refinement-steps) __Deprecated__
-    * [Mesh (file option)](https://github.com/ishovkun/wings/wiki/Mesh)
+* [Mesh](https://github.com/ishovkun/wings/wiki/Section-Mesh)
+    * Global refinement steps
+    * [Adaptive refinement steps]() __Deprecated__
+    * [Triangulation]()
     * Refinement regions __deprecated__
 * Well data
     * [Wells](https://github.com/ishovkun/wings/wiki/Keyword-wells)
