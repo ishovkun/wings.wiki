@@ -7,8 +7,9 @@
 1 ft (aka foot) = 0.3048 m, \
 1 day (you know, the period when the Earth turn around) = 86400 s, \
 1 bl (aka stb = stock tank barrel/us oil barrel) = 0.158987294928 m<sup>3</sup>, \
-1 cP (aka centipoise) = 10<sup>-3</sup>
-.
+1 cP (aka centipoise) = 10<sup>-3</sup>, \
+**bold** (gravity constant) = 9.80665 m/s<sup>2</sup>.
+
 ## Metric
 This unit system is almost equivalent to the standard SI system with the exception of permeability, which is measured in milidarcies. (1 md = 9.869233e-16 m<sup>2</sup>).
 
