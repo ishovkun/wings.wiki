@@ -27,3 +27,5 @@
     * T max
     * FSS tolerance
     * Max steps
+* AUX
+    * bitmap
