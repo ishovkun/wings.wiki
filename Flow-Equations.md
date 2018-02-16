@@ -7,7 +7,7 @@ Rigorously speaking, during the transition across the bubble point, some amount 
 Below the bubble point, all three phases are present in the reservoir. At the same time, the constitutes of these phases is not the same under the reservoir and surface conditions. **Wings** Blackoil formulation assumes that upon a transfer to the surface, gas can comes out of all three phases. No other component is released from other phases: water does not come out of the oleic or gaseous phases and oil is not released from water and gas either.
 
 The coefficients characterizing the amount of dissolved gas are as follows:
-R<subscript>go</subscript> (aka R<subt>s</sub>) is the amount of gas dissolved in the oleic phase in reservoir conditions.
+R<sub>go</sub> (aka R<sub>s</sub>) is the amount of gas dissolved in the oleic phase in reservoir conditions.
 R<sub>gw</sub> is the amount of gas dissolved in the water phase (I guess at some point I will allow this quantity to be non-zero only in the CO2 applications).
 
 *Note that Blackoil models usually consider gas only dissolved in oil. Since Wings also aims model to CO<sub>2</sub> sequestration applications, we allow gas to be dissolved in the water phase as well.  
