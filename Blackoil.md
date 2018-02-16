@@ -2,7 +2,7 @@
 Github markdown currently doesn't support math rendering, so this page is created by rendering images with
 [codecogs](http://www.codecogs.com/latex/eqneditor.php).
 
-[[/images/wings-multiphase-schematics.png|Schematics]]
+<img src="https://github.com/ishovkun/wings/wiki/images/wings-multiphase-schematics.png" width="400">
 
 Water Equation
 
