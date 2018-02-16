@@ -67,9 +67,9 @@ This unit system tries to mimic the conventional units used in Petroleum Enginee
     * Density oil
     * Density gas
 * PVT properties 
-    * Pressure: Pa
-    * Compressibility: 1/Pa
-    * Viscosity: Pa-s
+    * Pressure: psi
+    * Compressibility: 1/psi
+    * Viscosity: cPa
     * PVT water
     * PVT oil
     * PVT gas
