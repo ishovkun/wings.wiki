@@ -4,10 +4,10 @@
     * [Mesh (file option)](https://github.com/ishovkun/wings/wiki/Mesh)
     * Refinement regions __deprecated__
 * Well data
-    * Wells
-    * Schedule
+    * [Wells](https://github.com/ishovkun/wings/wiki/Keyword-wells)
+    * [Schedule](https://github.com/ishovkun/wings/wiki/Keyword-Schedule)
 * Equation data
-    * Fluid model
+    * [Fluid model](https://github.com/ishovkun/wings/wiki/Keyword-Fluid-model)
     * Solid model
     * Units
     * Permeability
