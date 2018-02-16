@@ -1,7 +1,8 @@
 **Wings** currently allows for the input in two unit systems: Metric and Field. 
 **Wings** currently outputs everything in SI units. 
+
 ## Nota bene:
-**Wings** the following conversion unit constants: \
+**Wings** uses exactly the following conversion unit constants: \
 1 Da (aka darcy) = 9.869233<sup>-13</sup> m<sup>2</sup> (1 md = 1e-3 Da), \
 1 ft (aka foot) = 0.3048 m, \
 1 day (you know, the period when the Earth turn around) = 86400 s, \
