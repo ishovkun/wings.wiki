@@ -1,13 +1,12 @@
 **Wings** currently allows for the input in two unit systems: Metric and Field. 
 **Wings** currently outputs everything in SI units. 
 ## Nota bene:
-**Wings** the following conversion unit constants:
-1 Da = 9.869233e-13 m<sup>2</sup> (1 md = 1e-3 Da) \
-1 ft = 0.3048 m,
-1 day = 86400 s,
-1 bl (aka stb = stock tank barrel/us oil barrel) = 0.158987294928 m<sup>3</sup>, \
-
-
+**Wings** the following conversion unit constants: \
+1 Da (aka darcy) = 9.869233e-13 m<sup>2</sup> (1 md = 1e-3 Da), \
+1 ft (aka foot) = 0.3048 m, \
+1 day (you know, the period when the Earth turn around) = 86400 s, \
+1 bl (aka stb = stock tank barrel/us oil barrel) = 0.158987294928 m<sup>3</sup>
+.
 ## Metric
 This unit system is almost equivalent to the standard SI system with the exception of permeability, which is measured in milidarcies. (1 md = 9.869233e-16 m<sup>2</sup>).
 
