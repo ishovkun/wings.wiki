@@ -8,7 +8,7 @@
     * [Schedule](https://github.com/ishovkun/wings/wiki/Keyword-Schedule)
 * Equation data
     * [Fluid model](https://github.com/ishovkun/wings/wiki/Keyword-Fluid-model)
-    * Solid model
+    * [Solid model](https://github.com/ishovkun/wings/wiki/Keyword-Solid-model)
     * Units
     * Permeability
     * Perm anisotropy
