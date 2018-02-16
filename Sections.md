@@ -3,9 +3,9 @@
     * [Adaptive refinement steps]() __Deprecated__
     * [Triangulation]()
     * Refinement regions __deprecated__
-* Well data
-    * [Wells](https://github.com/ishovkun/wings/wiki/Keyword-wells)
-    * [Schedule](https://github.com/ishovkun/wings/wiki/Keyword-Schedule)
+* [Well data](https://github.com/ishovkun/wings/wiki/Section-Well-data)
+    * [Wells]()
+    * [Schedule]()
 * Equation data
     * [Fluid model](https://github.com/ishovkun/wings/wiki/Keyword-Fluid-model)
     * [Solid model](https://github.com/ishovkun/wings/wiki/Keyword-Solid-model)
