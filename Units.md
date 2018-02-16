@@ -42,7 +42,7 @@ This unit system tries to mimic the conventional units used in Petroleum Enginee
 ### Well data section
 * Wells (radius entry): radius in ft
 * Wells (points entry): points in ft
-* Schedule (value entry): fluid ()rate in m/s, pressure in Pa
+* Schedule (value entry): fluid (water/oil) rate in Bbl<sup>3</sup>/day, gas rate in ft<sup>3</sup>/day, pressure in Pa
 ### Equation data section
 * All bitmap keywords (coord entry): coordinates in m
     * Permeability
