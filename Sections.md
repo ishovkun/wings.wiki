@@ -9,7 +9,7 @@
 * Equation data
     * [Fluid model](https://github.com/ishovkun/wings/wiki/Keyword-Fluid-model)
     * [Solid model](https://github.com/ishovkun/wings/wiki/Keyword-Solid-model)
-    * Units
+    * [Units](https://github.com/ishovkun/wings/wiki/Units)
     * Permeability
     * Perm anisotropy
     * Porosity
