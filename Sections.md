@@ -1,6 +1,6 @@
 * Mesh
-    * Global refinement steps
-    * Adaptive refinement steps
+    * [Global refinement steps](https://github.com/ishovkun/wings/wiki/Global-refinement-steps)
+    * [Adaptive refinement steps](https://github.com/ishovkun/wings/wiki/Adaptive-refinement-steps) __Deprecated__
     * Mesh (file option)
     * Refinement regions
 * Well data
