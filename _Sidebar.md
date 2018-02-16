@@ -8,5 +8,6 @@
 * [Units](https://github.com/ishovkun/wings/wiki/Units)
 ## Solution Techniques
 * [IMPES](https://github.com/ishovkun/wings/wiki/IMPES)
+* [Fluid-mechanical coupling](https://github.com/ishovkun/wings/wiki/Fluid-mechanical-coupling)
 ## Keywords
 * [Sections](https://github.com/ishovkun/wings/wiki/Sections)
