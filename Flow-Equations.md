@@ -2,7 +2,8 @@
 <img src="https://github.com/ishovkun/wings/wiki/images/wings-multiphase-schematics.png" width="800">
 
 The diagram above demonstrates the behavior of gas, oil, and water components in in-situ conditions above and below the bubble point as well is on the surface (standard conditions). 
-We assume that above the bubble point gas, oil, and water components are distributed in only liquid (oil and water) phases. When the reservoir pressure falls below the bubble point, gas may come out of either liquid phase*.
+We assume that above the bubble point gas, oil, and water components are distributed in only liquid (oil and water) phases (left column in the figure). When the reservoir pressure falls below the bubble point, gas may come out of either liquid phase*. 
+Rigorously speaking, during the transition across the bubble point, some amount of the gas component is transferred into the gaseous phase from both water and oleic phases. No transfer from the oleic phase to water phase or vice versa is allowed. 
 
 
 *Note that Blackoil models usually consider gas only dissolved in oil. Since Wings also aims model to CO<sub>2</sub> sequestration applications, we allow gas to be dissolved in the water phase as well.  
