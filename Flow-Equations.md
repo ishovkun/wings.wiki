@@ -56,3 +56,4 @@ S<sub>w</sub>, S<sub>o</sub>, and S<sub>g</sub> are water, oil, and gas saturati
 μ<sub>w</sub>, μ<sub>o</sub>, and μ<sub>g</sub> are water, oil, and gas viscosities, respectively, \
 α is the Biot coefficient, \
 c<sub>w</sub>, c<sub>o</sub>, c<sub>g</sub>, and c<sub>r</sub> are water, oil, gas, and rock compressibilities, respectively, \
+Δ z is the altitude difference between two cells.
