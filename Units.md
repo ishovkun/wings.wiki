@@ -8,6 +8,7 @@
 1 [day](https://en.wikipedia.org/wiki/Day) (you know, the period of the Earth turnaround) = 86400 s, \
 1 [bl](https://en.wikipedia.org/wiki/Barrel_(unit)#Oil_barrel) (aka stb = stock tank barrel/us oil barrel) = 0.158987294928 m<sup>3</sup>, \
 1 cP (aka [centipoise](https://en.wikipedia.org/wiki/Poise)) = 10<sup>-3</sup>, \
+1 [psi](https://en.wikipedia.org/wiki/Pounds_per_square_inch) = 6894.76 Pa, \
 **[Gravity constant](https://en.wikipedia.org/wiki/Gravity_of_Earth)** = 9.80665 m/s<sup>2</sup>.
 
 ## Metric
