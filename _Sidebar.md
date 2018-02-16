@@ -7,3 +7,5 @@
 * [Units](https://github.com/ishovkun/wings/wiki/Units)
 ## Solution Techniques
 * [IMPES](https://github.com/ishovkun/wings/wiki/IMPES)
+## Keywords
+* [Sections](https://github.com/ishovkun/wings/wiki/Sections)
