@@ -1,4 +1,8 @@
 * Mesh
+    * Global refinement steps
+    * Adaptive refinement steps
+    * Mesh (file option)
+    * Refinement regions
 * Well data
     * Wells
     * Schedule
