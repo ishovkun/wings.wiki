@@ -25,3 +25,6 @@ Affected keywords:
     * PVT water
     * PVT oil
     * PVT gas
+### Solver section
+    * Minimum time step: s
+    * T max: s
