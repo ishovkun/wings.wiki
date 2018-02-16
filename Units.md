@@ -11,7 +11,7 @@
 **[Gravity constant](https://en.wikipedia.org/wiki/Gravity_of_Earth)** = 9.80665 m/s<sup>2</sup>.
 
 ## Metric
-This unit system is almost equivalent to the standard SI system with the exception of permeability, which is measured in milidarcies. (1 md = 9.869233e-16 m<sup>2</sup>).
+This unit system is almost equivalent to the standard SI system with the exception of permeability, which is measured in milidarcies.
 
 Affected keywords:
 ### Mesh section
