@@ -1,4 +1,4 @@
-# Wings Multiphase
+## Wings Multiphase
 Github markdown currently doesn't support math rendering, so this page is created by rendering images with
 [codecogs](http://www.codecogs.com/latex/eqneditor.php).
 
