@@ -1,6 +1,8 @@
 # Wiki
 * [Home](https://github.com/ishovkun/wings/wiki)
 # Equations
-* [Blackoil](https://github.com/ishovkun/wings/wiki/Blackoil)
-* Elasticity
+* [Flow Equations](https://github.com/ishovkun/wings/wiki/Flow-Equations)
+* [Elasticity](https://github.com/ishovkun/wings/wiki/Elasticity)
+* Derivation
+## Solution Techniques
 * [IMPES](https://github.com/ishovkun/wings/wiki/IMPES)
