@@ -1,5 +1,6 @@
 # Wiki
 * [Home](https://github.com/ishovkun/wings/wiki)
+* [Build Instructions] (https://github.com/ishovkun/wings/wiki/Build-instructions)
 ## Equations
 * [Flow Equations](https://github.com/ishovkun/wings/wiki/Flow-Equations)
 * [Elasticity](https://github.com/ishovkun/wings/wiki/Elasticity)
