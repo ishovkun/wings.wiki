@@ -1,6 +1,6 @@
 Wells specified with only one coordinate point are vertical and assigned in only one cell.
  
-Examples:
+Examples: \
 This defines a vertical well entitled "A" with radius 0.5. The span of the well is one cell.
 A, 0.5,
 200, 100, 0.0;
