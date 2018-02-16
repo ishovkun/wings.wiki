@@ -3,6 +3,6 @@
 # Equations
 * [Flow Equations](https://github.com/ishovkun/wings/wiki/Flow-Equations)
 * [Elasticity](https://github.com/ishovkun/wings/wiki/Elasticity)
-* [Derivation](https://github.com/ishovkun/wings/wiki/Derivations)
+* [Derivation](https://github.com/ishovkun/wings/wiki/Derivation)
 ## Solution Techniques
 * [IMPES](https://github.com/ishovkun/wings/wiki/IMPES)
