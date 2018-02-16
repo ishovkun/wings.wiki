@@ -1,4 +1,16 @@
 **Wings** currently allows for the input in two unit systems: Metric and Field. 
 
 ## Metric
-This unit system is almost equivalent to the standard SI system with the exception of permeability, which is measured in milidarcies. (1 md = 9.869233e-16 m<sup>2</sup>.
+This unit system is almost equivalent to the standard SI system with the exception of permeability, which is measured in milidarcies. (1 md = 9.869233e-16 m<sup>2</sup>).
+
+Affected keywords:
+### Well data section
+* Wells (radius entry): radius in m<sup>2</sup>
+* Wells (points entry): points in m
+* Schedule (value entry): rate in m/s, pressure in Pa
+### Equation data section
+* All bitmap keywords (coord entry): coordinates in m
+- Permeability
+- Porosity
+- Young's modulus
+- Poisson's ratio
