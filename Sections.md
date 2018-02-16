@@ -19,3 +19,11 @@
     * PVT water
     * PVT oil
     * PVT gas
+    * Rel perm water
+    * Rel perm oil
+    * Rel perm gas
+* Solver
+    * Minimum time step
+    * T max
+    * FSS tolerance
+    * Max steps
