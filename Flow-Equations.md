@@ -9,6 +9,7 @@ Below the bubble point, all three phases are present in the reservoir. At the sa
 
 *Note that Blackoil models usually consider gas only dissolved in oil. Since Wings also aims model to CO<sub>2</sub> sequestration applications, we allow gas to be dissolved in the water phase as well.  
 
+## Mass balance
 Water Equation
 
 ![equation](http://latex.codecogs.com/gif.latex?%5Cfrac%7B%5Cphi%7D%7BB_w%7D%20%5Cfrac%7B%5Cpartial%20S_w%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BS_w%7D%7BB_w%5E0%7D%20%5Cleft%28%5Cfrac%7B1%7D%7BN%7D%20&plus;%20%5Cphi%5E0%20C_w%20%5Cright%29%20%5Cfrac%7B%5Cpartial%20p%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cfrac%7BS_w%20%5Calpha%7D%7BB_w%5E0%7D%20%5Cfrac%7B%5Cpartial%20%5Cvarepsilon_v%7D%7B%5Cpartial%20t%7D%20%3D%20-%5Cnabla%20%5Ccdot%20%5Cleft%5B%20%5Cfrac%7Bk%20k_w%7D%7BB_w%20%5Cmu_w%7D%20%5Cleft%28%20%5Cnabla%20p_w%20-%20%5Crho_w%20%5Cbold%7Bg%7D%20%5Cright%29%20%5Cright%5D)
