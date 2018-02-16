@@ -3,7 +3,7 @@
 1 - total rate control (fixed total production rate). Metric: m3/day, Field: ft3/day \
 2 - phase 1 injector rate control (fixed phase injection rate). Metric: m3/day, Field: bbl/day \
 3 - phase 2 injector rate control (fixed phase injection rate). Metric: m3/day, Field: (bbl/day for fluid, ft3/day for gas). \
-4 - phase 3 injector rate control (fixed phase injection rate). Phase 3 is always gas -- not implemented
+4 - phase 3 injector rate control (fixed phase injection rate). Phase 3 is always gas -- not implemented \
 Gas injectors not implemented yet!
 
 ## Examples
