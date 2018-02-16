@@ -18,3 +18,10 @@ Affected keywords:
     * Density water
     * Density oil
     * Density gas
+* PVT properties 
+    * Pressure: Pa
+    * Compressibility: 1/Pa
+    * Viscosity: Pa-s
+    * PVT water
+    * PVT oil
+    * PVT gas
