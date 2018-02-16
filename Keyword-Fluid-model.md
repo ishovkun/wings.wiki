@@ -5,3 +5,122 @@ It can be
 * Deadoil (two-phase water + oil)
 * WaterGas (two phases water + gas)
 * Blackoil (three phases)
+
+## Required keywords for each fluid model
+### Liquid -- this works
+```
+subsection Mesh
+
+Mesh file                  domain.msh /
+
+subsection Well data
+
+Wells
+# name r coords
+A, 0.1,
+1.5, 0.5, 0.0; # this defines a vertical well occupying one cell
+B, 0.01,
+1.5, 2.5, 0.0,
+2.5, 1.5, 0.0;
+C, 0.1,
+1.5, 1.0, 0.0,
+2.5, 1.0, 0.0,
+3.5, 1.0, 0.0
+/
+
+Schedule
+0, A, 1, 15, 0;
+1, A, 1, 0, 0;
+1, B, 0, 10, 0;
+/
+
+subsection Equation data
+
+Fluid model             Liquid /
+Units                   Metric /
+# Young modulus         1e8 /
+# Poisson ratio         0.3 /
+Density water           1000 /
+Permeability            bitmap perm4x4_homog.dat /
+Porosity                0.3 /
+Perm anisotropy         1, 1, 1 /
+
+PVT water
+# p Bw   Cw    mu_w   R_wg
+10, 1.0, 5e-10, 1e-3, 0 /
+
+
+subsection Solver
+
+Minimum time step    1e-5 /
+T max                100 /
+FSS tolerance        1e-8 /
+Max FSS steps        30 /
+
+```
+### Gas -- not implemented
+### Deadoil
+```
+subsection Mesh
+
+Global refinement steps    4 /
+Adaptive refinement steps  4 /
+Mesh file                  3x3x1.msh /
+# Local refinement regions 16, 24, 17.5, 22.5, 0 ,0 /
+
+subsection Well data
+
+Wells
+# name r coords
+A, 0.5,
+200, 100, 0.0;
+B, 0.5,
+600, 300, 0.0;
+C, 0.5,
+1000, 500, 0.0;
+/
+
+Schedule
+# time well control value skin
+0, A, 1, 2000, 0;  # producer
+0, B, 2, 3000, 0;  # water injector
+0, C, 0, 800, 0;   # pressure control
+/
+
+subsection Equation data
+Fluid model             DeadOil /
+Units                   Field /
+Permeability            bitmap perm4x4_homog.dat /
+Porosity                0.26 /
+Perm anisotropy         1, 1, 1 /
+Density water           1000 /
+Density oil             800 /
+
+PVT water
+# p Bw   Cw    mu_w R_wg
+10, 1.0, 5e-6, 1.0, 0 /
+
+PVT oil
+# p Bo   Co    mu_o  R_s
+01, 1.0, 8e-6, 5,    0.0;
+10, 1.0, 8e-6, 5,    0.0;
+20, 1.0, 8e-6, 5,    0.0;
+30, 1.0, 8e-6, 5,    0.0;
+/
+
+Rel perm water
+# Sw_crit k_rw0 nw
+0.2,      0.2,  3 /
+
+Rel perm oil
+# So_rw k_ro0 no
+0.2,    1.0,  3 /
+
+subsection Solver
+Minimum time step    0.1 /
+T max                100 /
+FSS tolerance        1e-8 /
+Max FSS steps        30 /
+```
+### WaterGas -- not implemented
+### Blackoil -- not implemented
