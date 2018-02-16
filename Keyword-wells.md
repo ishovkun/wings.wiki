@@ -1,8 +1,8 @@
 Wells specified with only one coordinate point are vertical and assigned in only one cell.
 Several wells are separated by semicolons.
  
-Examples: \
-* This defines a vertical well entitled "A" with radius 0.5. The span of the well is one cell. \
+Examples:
+* This defines a vertical well entitled "A" with radius 0.5. The span of the well is one cell. 
 ```
 Wells
 A, 0.5,
@@ -17,7 +17,7 @@ B, 0.01,
 1.5, 2.5, 0.0,
 2.5, 1.5, 0.0; /
 ```
-* Specifying several wells: \
+* Specifying several wells: 
 ```
 Wells
 A, 0.5,
