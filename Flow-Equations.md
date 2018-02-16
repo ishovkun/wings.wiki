@@ -8,7 +8,7 @@ Below the bubble point, all three phases are present in the reservoir. At the sa
 
 The coefficients characterizing the amount of dissolved gas are as follows:
 R<subscript>go</subscript> (aka R<subscript>s</subscript>) is the amount of gas dissolved in the oleic phase in reservoir conditions.
-R<subscript>gw</subscript> is the amount of gas dissolved in the water phase (I guess at some point I will allow this quantity to be non-zero only in the CO2 applications).
+R<sub>gw</sub> is the amount of gas dissolved in the water phase (I guess at some point I will allow this quantity to be non-zero only in the CO2 applications).
 
 *Note that Blackoil models usually consider gas only dissolved in oil. Since Wings also aims model to CO<sub>2</sub> sequestration applications, we allow gas to be dissolved in the water phase as well.  
 
