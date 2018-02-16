@@ -10,7 +10,11 @@ Affected keywords:
 * Schedule (value entry): rate in m/s, pressure in Pa
 ### Equation data section
 * All bitmap keywords (coord entry): coordinates in m
-- Permeability
-- Porosity
-- Young's modulus
-- Poisson's ratio
+    * Permeability
+    * Porosity
+    * Young's modulus
+    * Poisson's ratio
+* Density: kg/m<sup>3</sup>
+    * Density water
+    * Density oil
+    * Density gas
