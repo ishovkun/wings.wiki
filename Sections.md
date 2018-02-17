@@ -22,10 +22,13 @@
     * Rel perm water
     * Rel perm oil
     * Rel perm gas
+* Boundary conditions
 * Solver
     * Minimum time step
     * T max
     * FSS tolerance
     * Max steps
+    * Linear solver solid
+    * Linear solver fluid
 * AUX
     * bitmap
