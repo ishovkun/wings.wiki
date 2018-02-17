@@ -4,6 +4,7 @@
 ## Equations
 * [Flow Equations](https://github.com/ishovkun/wings/wiki/Flow-Equations)
 * [Elasticity](https://github.com/ishovkun/wings/wiki/Elasticity)
+* [Well model]
 * [Derivation](https://github.com/ishovkun/wings/wiki/Derivation)
 * [Units](https://github.com/ishovkun/wings/wiki/Units)
 ## Solution Techniques
