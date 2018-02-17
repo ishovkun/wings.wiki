@@ -23,5 +23,5 @@ Triangulation 10 10 1 0 0 30 30 30 60 /
 ```
 * The following example tells **Wings** to read the mesh file in the .msh format.
 ```
-Triangulation msh mesh_file.msh / # (currently must not write gmsh, only: Mesh file 
+Triangulation msh mesh_file.msh /
 ```
