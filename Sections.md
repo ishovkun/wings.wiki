@@ -23,7 +23,7 @@
     * Rel perm oil
     * Rel perm gas
 * Boundary conditions
-* Solver
+* [Solver](https://github.com/ishovkun/wings/wiki/Section-Solver)
     * Minimum time step
     * T max
     * FSS tolerance
