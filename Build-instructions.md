@@ -29,6 +29,15 @@ make
 make install
 ~~~~
 
+### Building p4est
+p4est can be obtained from http://www.p4est.org/.
+Then use the build script bundled with deal.ii located at
+path-to-dealii/doc/external-libs/p4est-setup.sh.
+Finally, build p4est by issuing
+~~~
+sh ./p4est-setup.sh p4est-x-y-z.tar.gz $HOME/share/p4est
+~~~
+
 ### Building boost (may be optional)
 The default boost libraries from the Ubuntu 16.04 repositories were too old,
 so that cmake preferred to used the boost version bundled with deal.ii.
@@ -53,7 +62,7 @@ cmake -DCMAKE_INSTALL_PREFIX=$HOME/share/dealii \
       -DDEAL_II_WITH_TRILINOS=ON \
       -DDEAL_II_WITH_P4EST=ON \
       -DTRILINOS_DIR=$HOME/share/trilinos \
-      -DP4EST_DIR=/path/to/p4est \
+      -DP4EST_DIR=$HOME/share/p4est/DEBUG \
       ..
 make
 make install
